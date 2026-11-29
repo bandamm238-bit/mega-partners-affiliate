@@ -492,7 +492,7 @@ function changeLanguage(lang) {
   links[3].textContent = t.about;
   links[4].textContent = t.apply;
 
-  document.querySelector(".hero .eyebrow").textContent = t.eyebrow;
+  document.querySelector('[data-i18n="eyebrow"]').textContent = t.eyebrow;
   document.querySelector(".hero-copy").textContent = t.heroCopy;
   document.querySelector('[data-i18n="heroHeading"]').textContent = t.heroHeading;
   document.querySelector('[data-i18n="heroHighlight"]').textContent = t.heroHighlight;
@@ -606,3 +606,43 @@ document.querySelectorAll("[data-lang]").forEach(button => {
 
 const savedLanguage = localStorage.getItem("siteLanguage") || "en";
 changeLanguage(savedLanguage);
+// Language dropdown functionality
+const languageTrigger = document.querySelector(".language-trigger");
+const languageMenu = document.querySelector(".language-menu");
+
+const languageFlags = {
+  en: "🇬🇧",
+  fr: "🇫🇷",
+  ar: "🇲🇦",
+  de: "🇩🇪"
+};
+
+function updateLanguageDisplay(lang) {
+  document.querySelector(".current-flag").textContent = languageFlags[lang];
+  document.querySelector(".current-lang").textContent = lang.toUpperCase();
+}
+
+if (languageTrigger && languageMenu) {
+  languageTrigger.addEventListener("click", () => {
+    const isOpen = languageMenu.classList.toggle("open");
+    languageTrigger.setAttribute("aria-expanded", String(isOpen));
+  });
+
+  document.querySelectorAll(".language-menu [data-lang]").forEach(button => {
+    button.addEventListener("click", () => {
+      const lang = button.dataset.lang;
+      updateLanguageDisplay(lang);
+      languageMenu.classList.remove("open");
+      languageTrigger.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  document.addEventListener("click", event => {
+    if (!event.target.closest(".language-dropdown")) {
+      languageMenu.classList.remove("open");
+      languageTrigger.setAttribute("aria-expanded", "false");
+    }
+  });
+
+  updateLanguageDisplay(savedLanguage);
+}
