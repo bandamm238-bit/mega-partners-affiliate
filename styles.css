@@ -64,3 +64,69 @@ html[dir="rtl"] .apply-points span:before {
     padding-top: 10px;
   }
 }
+/* Language dropdown */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.language-dropdown {
+  position: relative;
+  direction: ltr;
+}
+
+.language-trigger {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 8px 11px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fff;
+  color: var(--navy);
+  font-size: 12px;
+  font-weight: 750;
+  cursor: pointer;
+}
+
+.language-arrow {
+  font-size: 9px;
+  color: var(--muted);
+}
+
+.language-menu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 9px);
+  right: 0;
+  min-width: 155px;
+  padding: 6px;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  box-shadow: 0 12px 30px rgba(16,27,45,.14);
+  z-index: 20;
+}
+
+.language-menu.open {
+  display: block;
+}
+
+.language-menu button {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  border: 0;
+  border-radius: 6px;
+  background: transparent;
+  color: var(--ink);
+  text-align: left;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.language-menu button:hover {
+  background: #e8f8f5;
+  color: var(--navy);
+}
