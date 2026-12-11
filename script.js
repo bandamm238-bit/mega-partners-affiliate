@@ -592,7 +592,6 @@ function changeLanguage(lang) {
   document.querySelector('[data-i18n="applyPoint3"]').textContent = t.applyPoint3;
   document.querySelector('[data-i18n="contactHeading"]').textContent = t.contactHeading;
 document.querySelector('[data-i18n="contactSubheading"]').textContent = t.contactSubheading;
-});
 
   document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
     el.placeholder = t[el.dataset.i18nPlaceholder];
