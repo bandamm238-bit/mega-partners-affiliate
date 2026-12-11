@@ -29,6 +29,11 @@ const translations = {
     about: "About",
     apply: "Apply now",
     eyebrow: "LEARN · CONNECT · GROW",
+    trustTitle: "BUILT FOR THE PEOPLE BEHIND THE TRAFFIC",
+    trustCreators: "Creators",
+    trustPublishers: "Publishers",
+    trustMediaBuyers: "Media buyers",
+    trustCommunities: "Community owners",
     heroCopy: "Practical affiliate marketing guidance for creators, publishers, and experienced traffic partners. Build your skills, understand your options, and start a conversation.",
     academyTitle: "THE AFFILIATE ACADEMY",
     academyHeading: "Learn the fundamentals.",
@@ -143,6 +148,11 @@ floatText2: "Beginner or experienced",
     about: "À propos",
     apply: "Postuler",
     eyebrow: "APPRENDRE · CONNECTER · GRANDIR",
+    trustTitle: "CONÇU POUR CEUX QUI GÉNÈRENT LE TRAFIC",
+    trustCreators: "Créateurs",
+    trustPublishers: "Éditeurs",
+    trustMediaBuyers: "Acheteurs média",
+    trustCommunities: "Gestionnaires de communautés",
     heroCopy: "Des conseils pratiques en marketing d'affiliation pour les créateurs, éditeurs et partenaires expérimentés.",
     academyTitle: "L'ACADÉMIE D'AFFILIATION",
     academyHeading: "Apprenez les fondamentaux.",
@@ -257,6 +267,11 @@ floatText2: "Débutant ou expérimenté",
     about: "من نحن",
     apply: "قدّم الآن",
     eyebrow: "تعلّم · تواصل · تطوّر",
+    trustTitle: "صُمّم للعاملين في مجال الزيارات الرقمية",
+    trustCreators: "صنّاع المحتوى",
+    trustPublishers: "الناشرون",
+    trustMediaBuyers: "مسوّقو الإعلانات",
+    trustCommunities: "أصحاب المجتمعات الرقمية",
     heroCopy: "إرشادات عملية في التسويق بالعمولة لصناع المحتوى والناشرين وشركاء التسويق.",
     academyTitle: "أكاديمية التسويق بالعمولة",
     academyHeading: "تعلّم الأساسيات.",
@@ -371,6 +386,11 @@ floatText2: "مبتدئ أو محترف",
     about: "Über uns",
     apply: "Jetzt bewerben",
     eyebrow: "LERNEN · VERNETZEN · WACHSEN",
+    trustTitle: "FÜR ALLE, DIE TRAFFIC AUFBAUEN",
+    trustCreators: "Creator",
+    trustPublishers: "Publisher",
+    trustMediaBuyers: "Media Buyer",
+    trustCommunities: "Community-Betreiber",
     heroCopy: "Praktische Affiliate-Marketing-Tipps für Creator, Publisher und erfahrene Traffic-Partner.",
     academyTitle: "DIE AFFILIATE-AKADEMIE",
     academyHeading: "Lerne die Grundlagen.",
@@ -493,6 +513,11 @@ function changeLanguage(lang) {
   links[4].textContent = t.apply;
 
   document.querySelector('[data-i18n="eyebrow"]').textContent = t.eyebrow;
+  document.querySelector('[data-i18n="trustTitle"]').textContent = t.trustTitle;
+  document.querySelector('[data-i18n="trustCreators"]').textContent = t.trustCreators;
+  document.querySelector('[data-i18n="trustPublishers"]').textContent = t.trustPublishers;
+  document.querySelector('[data-i18n="trustMediaBuyers"]').textContent = t.trustMediaBuyers;
+  document.querySelector('[data-i18n="trustCommunities"]').textContent = t.trustCommunities;
   document.querySelector(".hero-copy").textContent = t.heroCopy;
   document.querySelector('[data-i18n="heroHeading"]').textContent = t.heroHeading;
   document.querySelector('[data-i18n="heroHighlight"]').textContent = t.heroHighlight;
