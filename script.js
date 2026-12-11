@@ -12,14 +12,7 @@ if (menuButton && nav) {
 }
 document.querySelectorAll("#year").forEach(el => el.textContent = new Date().getFullYear());
 
-const form = document.querySelector("#partner-form");
-if (form) {
-  form.addEventListener("submit", event => {
-    event.preventDefault();
-    const status = document.querySelector("#form-status");
-    status.textContent = "Thanks! This is a preview form only. It is not connected to a submission service yet.";
-  });
-}
+
 // Language switcher
 const translations = {
   en: {
@@ -84,6 +77,8 @@ const translations = {
     proButton: "Discuss a partnership",
     applyEyebrow: "LET'S START A CONVERSATION",
     applyHeading: "Tell us about your audience.",
+    contactHeading: "Choose how to contact me",
+contactSubheading: "Let's discuss your partnership.",
     applyDescription: "Share a few details about your experience and traffic sources. We can then understand your goals and discuss possible next steps.",
     applyPoint1: "✓ No guaranteed earnings claims",
     applyPoint2: "✓ Clear, relevant information",
@@ -203,6 +198,8 @@ floatText2: "Beginner or experienced",
     proButton: "Discuter d'un partenariat",
 applyEyebrow: "COMMENÇONS UNE CONVERSATION",
 applyHeading: "Parlez-nous de votre audience.",
+    contactHeading: "Choisissez comment me contacter",
+contactSubheading: "Parlons de votre partenariat.",
 applyDescription: "Partagez quelques informations sur votre expérience et vos sources de trafic afin que nous puissions comprendre vos objectifs et discuter des prochaines étapes.",
 applyPoint1: "✓ Aucune promesse de gains garantis",
 applyPoint2: "✓ Des informations claires et pertinentes",
@@ -322,6 +319,8 @@ floatText2: "Débutant ou expérimenté",
     proButton: "ناقش الشراكة",
 applyEyebrow: "لنبدأ الحوار",
 applyHeading: "أخبرنا عن جمهورك.",
+    contactHeading: "اختر طريقة التواصل معي",
+contactSubheading: "لنتحدث عن فرصة التعاون.",
 applyDescription: "شاركنا بعض التفاصيل حول خبرتك ومصادر الزيارات لديك، حتى نفهم أهدافك ونناقش الخطوات التالية الممكنة.",
 applyPoint1: "✓ لا توجد وعود بأرباح مضمونة",
 applyPoint2: "✓ معلومات واضحة وذات صلة",
@@ -441,6 +440,8 @@ floatText2: "مبتدئ أو محترف",
     proButton: "Partnerschaft besprechen",
 applyEyebrow: "LASS UNS INS GESPRÄCH KOMMEN",
 applyHeading: "Erzähl uns von deiner Zielgruppe.",
+    contactHeading: "Wähle, wie du mich kontaktieren möchtest",
+contactSubheading: "Lass uns über eine Partnerschaft sprechen.",
 applyDescription: "Teile einige Informationen über deine Erfahrung und Traffic-Quellen, damit wir deine Ziele verstehen und mögliche nächste Schritte besprechen können.",
 applyPoint1: "✓ Keine garantierten Verdienstversprechen",
 applyPoint2: "✓ Klare und relevante Informationen",
@@ -589,21 +590,8 @@ function changeLanguage(lang) {
   document.querySelector('[data-i18n="applyPoint1"]').textContent = t.applyPoint1;
   document.querySelector('[data-i18n="applyPoint2"]').textContent = t.applyPoint2;
   document.querySelector('[data-i18n="applyPoint3"]').textContent = t.applyPoint3;
-  document.querySelector('[data-i18n="formHeading"]').textContent = t.formHeading;
-  document.querySelector('[data-i18n="formRequired"]').textContent = t.formRequired;
-  document.querySelector('[data-i18n="formName"]').textContent = t.formName;
-  document.querySelector('[data-i18n="formContact"]').textContent = t.formContact;
-  document.querySelector('[data-i18n="formCountry"]').textContent = t.formCountry;
-  document.querySelector('[data-i18n="formExperience"]').textContent = t.formExperience;
-  document.querySelector('[data-i18n="formTraffic"]').textContent = t.formTraffic;
-  document.querySelector('[data-i18n="formDetails"]').textContent = t.formDetails;
-  document.querySelector('[data-i18n="formSubmit"]').textContent = t.formSubmit;
-  document.querySelector('[data-i18n="formDisclaimer"]').textContent = t.formDisclaimer;
-  document.querySelectorAll("#partner-form option[data-i18n]").forEach(option => {
-  const key = option.dataset.i18n;
-  if (t[key] !== undefined) {
-    option.textContent = t[key];
-  }
+  document.querySelector('[data-i18n="contactHeading"]').textContent = t.contactHeading;
+document.querySelector('[data-i18n="contactSubheading"]').textContent = t.contactSubheading;
 });
 
   document.querySelectorAll("[data-i18n-placeholder]").forEach(el => {
